@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual HTML</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background-color: #93B1B5; 
+        }
+        .header-bar {
+            background-color: #52ab98; 
+            color: white;
+            padding: 15px 0;
+        }
+        .card-custom {
+            background-color: #4F7C82;
+            border: none;
+        }
+        .btn-custom {
+            background-color: #2b6777;
+            color: rgb(9, 9, 9);
+            border: none;
+        }
+        .btn-custom:hover {
+            background-color: #190fd1;
+            color: white;
+        }
+        .code-block {
+            background-color: #0B2E33;
+            color: #17ca34;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+        .preview-block {
+            background-color: white;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+<div class="header-bar text-center">
+    <h2>MANUAL HTML BASICO</h2>
+    <span class="float-end me-3">Instituto Tecnológico Bolivia Mar</span>
+</div>
+
+<div class="container mt-4">
+    <h3 class="text-center mb-4">Aqui aprenderas etiquetas de HTML basico  SUERTE..!</h3>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+       
+        <!-- 1-->
+       
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    
+                    <h5 class="text-dark">&lt;title&gt;</h5>
+                    <p>Título del documento que se muestra en la pestaña del navegador.</p>
+                    
+
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo1">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview1">Ver en Browser</button>
+                    </div>
+
+                   
+                    <div class="collapse mt-3" id="codigo1">
+                        <div class="code-block">
+                          &lt;title&gt;Mi Página Web&lt;/title&gt;
+                        </div>
+                    </div>
+
+                    <!-- AREA DE VISUALIZACION -->
+                    <div class="collapse mt-3" id="preview1">
+                        <div class="preview-block">
+                            <p>Se vería así en la pestaña del navegador:</p>
+                            <div style="border:1px solid #ccc; padding:5px; background:#f0f0f0;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--2-->
+       
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h1&gt;</h5>
+                    <p>Te muestra el encabezado del documento (tituto).</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo2">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview2">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo2">
+                        <div class="code-block">
+                          &lt;h1&gt;Título Principal&lt;/h1&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview2">
+                        <div class="preview-block">
+                            <h1>Título</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--3-->
+       
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h2&gt;</h5>
+                    <p>Te muestra el encabezado deacuerdo a el tamaño hx en este caso h2.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo3">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview3">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo3">
+                        <div class="code-block">
+                          &lt;h2&gt;Título&lt;/h2&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview3">
+                        <div class="preview-block">
+                            <h2>Título</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <!--4-->
+       
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h3&gt;</h5>
+                    <p>Te muestra el encabezado deacuerdo a el tamaño hx en este caso h3.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo4">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview4">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo4">
+                        <div class="code-block">
+                          &lt;h3&gt;Título&lt;/h3&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview4">
+                        <div class="preview-block">
+                            <h3>Título</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--5-->
+       
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h4&gt;</h5>
+                    <p>Te muestra el encabezado deacuerdo a el tamaño hx en este caso h4.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo5">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview5">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo5">
+                        <div class="code-block">
+                          &lt;h4&gt;Título&lt;/h4&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview5">
+                        <div class="preview-block">
+                            <h4>Título</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--6-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h5&gt;</h5>
+                    <p>Te muestra el encabezado deacuerdo a el tamaño hx en este caso h5.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo6">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview6">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo6">
+                        <div class="code-block">
+                          &lt;h5&gt;Título&lt;/h5&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview6">
+                        <div class="preview-block">
+                            <h5>Título</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--7-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;h6&gt;</h5>
+                    <p>Te muestra el encabezado deacuerdo a el tamaño hx en este caso h6.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo7">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview7">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo7">
+                        <div class="code-block">
+                          &lt;h6&gt;Título&lt;/h6&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview7">
+                        <div class="preview-block">
+                            <h6>Título</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--8-->
+        
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;p&gt;</h5>
+                    <p>Define un párrafo de texto.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo8">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview8">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo8">
+                        <div class="code-block">
+                           &lt;p&gt;Parrafo.&lt;/p&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview8">
+                        <div class="preview-block">
+                            <p>Parrafo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--9-->
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;img&gt;</h5>
+                    <p>Inserta una imagen en la pagina.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo9">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview9">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo9">
+                        <div class="code-block">
+                           &lt;img src=" imagen.jpg" alt="texto"&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview9">
+                        <div class="preview-block">
+                          <img src="imagen/fondo.jpeg" alt="ejemplo" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--10-->
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;html&gt;</h5>
+                    <p>Define el inicio del documento HTML. </p>
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo10">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview10">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo10">
+                        <div class="code-block">
+                           &lt;html&gt;&lt;/html&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview10">
+                        <div class="preview-block">
+                          <img src="imagen/body.jpeg" alt="ejemplo" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--11-->
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;head&gt;</h5>
+                    <P>Se usa para definir la informacion necesaria para configurar la pagina web,como el titulo.</P>
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo11">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview11">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo11">
+                        <div class="code-block">
+                           &lt;head&gt;&lt;/head&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview11">
+                        <div class="preview-block">
+                          <img src="imagen/body.jpeg" alt="ejemplo" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--12-->
+        <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;body&gt;</h5>
+                    <P>Este elemento determina el contenido del documento(la parte visible de la pagina)</P>
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo12">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview12">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo12">
+                        <div class="code-block">
+                           &lt;body&gt;&lt;/body&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview12">
+                        <div class="preview-block">
+                          <img src="imagen/body.jpeg" alt="ejemplo" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <!--13-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;B&gt;</h5>
+                    <p>Estilo negrilla.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo13">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview13">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo13">
+                        <div class="code-block">
+                          &lt;B&gt;estilo negrilla&lt;/B&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview13">
+                        <div class="preview-block">
+                            <B>estilo negrilla</B>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--14-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;U&gt;</h5>
+                    <p>define un texto que debe aparecer subrayado.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo14">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview14">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo14">
+                        <div class="code-block">
+                          &lt;p&gt;este texto esta&lt;u&gt;subrayado&lt;/u&gt;.&lt;/p&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview14">
+                        <div class="preview-block">
+                            <p>Este texto esta <u>subrayado</u>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+         <!--15-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;marquee&gt;</h5>
+                    <p>Hace que el texto se de desplace automaticamente por la pantalla</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo15">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview15">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo15">
+                        <div class="code-block">
+                          &lt;marquee behavior="scroll" direction="left"&gt;tommy&lt;/marquee&gt;</div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview15">
+                        <div class="preview-block">
+                            <marquee dehavior="scroll"direction="left">tommy</marquee>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--16-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;font&gt;</h5>
+                    <p>Sirve para cambiar el color, tamaño y tipo de fuente del texto</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo16">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview16">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo16">
+                        <div class="code-block">
+                          &lt;font color="blue" size="5" face="Arial"&gt;texto con estilo &lt;/font&gt;</div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview16">
+                        <div class="preview-block">
+                            <font color="blue" size="5" face="arial">texto azul, tamaño 5 y fuente arial</font>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+           <!--17-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;blockquote&gt;</h5>
+                    <p>Se usa para definir una cita o texto extraido de otra fuente</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo17">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview17">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo17">
+                        <div class="code-block">
+                          &lt;blockquote&gt;WLALEY LINKIR PARCK&lt;BLOckquote&gt;</div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview17">
+                        <div class="preview-block">
+                            <blockquote>WLALEY LINKIR PARCK</blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--18-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;textarea&gt;</h5>
+                    <p>Crea un campo de texto multilinea para ingresar comentarios o notas</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo18">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview18">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo18">
+                        <div class="code-block">
+                          &lt;textarea rows="4" cols="30" placeholder="escribe tu texto..."&lt;/textarea&gt;</div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview18">
+                        <div class="preview-block">
+                            <textarea rows="4" cols="30" placeholder="escribe tu texto..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--19-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;input&gt;</h5>
+                    <p>Permite al usuario ingresar datos. Puede ser de diferentes tipos.</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo19">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview19">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo19">
+                        <div class="code-block">
+                          &lt;input type="text" placeholder="usuario"&lt;br&gt;&lt;input type="password" placeholder="contraseña"&gt;</div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview19">
+                        <div class="preview-block">
+                            <input type="text" placeholder="usuario"<br><input type="password" placeholder="contraseña">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>ç
+
+           <!--20-->
+       <div class="col">
+            <div class="card card-custom shadow">
+                <div class="card-body">
+                    <h5 class="text-dark">&lt;input&gt;</h5>
+                    <p>Define un formulario para racolectar y enviar datos del usuario</p>
+                    
+                    <div class="d-flex justify-content-between mt-3">
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#codigo20">Ver Código</button>
+                        <button class="btn btn-custom" type="button" data-bs-toggle="collapse" data-bs-target="#preview20">Ver en Browser</button>
+                    </div>
+
+                    <div class="collapse mt-3" id="codigo20">
+                        <div class="code-block">
+                            &lt;form&gt;
+                                &lt;label&gt;Nombre:&lt;/label&gt;&lt;br&gt;
+                                &lt;input type="text" class="form-control mb-2"&gt;
+                                &lt;button type="button" class="btn btn-primary btn-sm"&gt;Envia r&lt;/button&gt;
+                            &lt;/form&gt;
+                        </div>
+                    </div>
+
+                    <div class="collapse mt-3" id="preview20">
+                        <div class="preview-block">
+                            <form>
+                                <label>Nombre:</label><br>
+                                <input type="text" class="form-control mb-2">
+                                <button type="button" class="btn btn-primary btn-sm">Enviar</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
